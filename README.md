@@ -1,17 +1,61 @@
-# login_form_app
+# 🔐 Flutter Login Form
 
-A new Flutter project.
+A simple Flutter application demonstrating a responsive login form with **form validation**, **regular expressions (Regex)**, and **interactive UI components**. The project showcases Flutter's form handling and basic state management using `StatefulWidget`.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+- Email validation using Regex
+- Password validation using Regex
+- Form validation with `GlobalKey<FormState>`
+- TextEditingController
+- Real-time validation
+- Login success and error messages
+- Interactive buttons using `InkWell`
+- Interactive buttons using `GestureDetector`
+- Responsive UI with `SingleChildScrollView`
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Technologies Used
+
+- Flutter
+- Dart
+- Material Design Widgets
+
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Flutter SDK
+- Dart SDK
+- Android Studio or Visual Studio Code
+- Android Emulator or Physical Device
+
+
+## 🎯 Learning Objectives
+
+- Flutter Forms
+- Form Validation
+- Regex Validation
+- StatefulWidget
+- TextEditingController
+- InkWell
+- GestureDetector
+- Basic State Management
+
+---
+
+## 👨‍💻 Author
+
+**Usman Jutt**
+
+GitHub: https://github.com/juttu6348-collab
+
+---
+
+## 📄 License
+
+This project is created for educational and learning purposes.
